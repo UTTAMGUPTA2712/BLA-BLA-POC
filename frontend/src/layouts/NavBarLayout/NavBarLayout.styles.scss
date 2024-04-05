@@ -1,0 +1,20 @@
+#base-container {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    background-size: cover;
+    justify-content: center;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    #nav-bar {
+        width: 100%;
+        height: 64px;
+    }
+
+    #base-content {
+        width: 100%;
+        height: calc(100% - 64px);
+    }
+}
